@@ -1,0 +1,51 @@
+ #root {
+    text-align: center;
+    background-image : radial-gradient(
+    circle 382px at 50% 50.2%,
+    rgba(73, 76, 212, 1 ) 0.1%,
+    rgba(3,1,50,1) 100.2%    
+      );
+    height: 100vh;
+    overflow: hidden;
+     
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+ 
+.Card {
+  border-radius: 20px;
+  padding: 10px;
+  background: rgba(255, 255, 255,0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  margin: 20px;
+  height: 220px;
+  width: 240px;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.input {
+    border-radius: 20px;
+    border: 0;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    padding: 10px;
+}
+
+.btn {
+    border-radius: 20px;
+    border: 1px;
+    padding: 10px 20px ;
+    margin: 5px ;
+    background-color: rgb(96, 96, 243);
+} 
+
+
+
+ 
